@@ -28,6 +28,94 @@ Kad pilnai atliktume projektą mums reikėjo, kad žaidime žaidėjas galėtų d
 Paleidus žaidimą matome žaidimo pradžios meniu, kur galima nueiti į lygių pasirinkimo meniu. Pačioj pradžioj žaidėjas galės tik žaisti pirmą lygį, tada parėjęs jį galės eiti į antrą ir t.t. 
 
 # Testavimas
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/HP/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/HP/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:" ";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:186;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{text-align:center;
+	vertical-align:middle;}
+.xl64
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl65
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#E49EDD;
+	mso-pattern:black none;}
+.xl66
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+NR | Veiksmas | Hipotezė | Rezultatas
+-- | -- | -- | --
+1 | Paspaudus   ant mygtuko su vienetu lygių pasirinkimo lange atsirandame pirmame lygyje   (Levelio pasirinkimo langas) | Pereinama   į pirmą lygį | Hipotezė   pasitvirtino
+2 | Paspaudus   m klavišą atsidaro galerija (Kol esame lygyje langas) | Atsidaro   galerija | Hipotezė   pasitvirtino
+3 | Papsaudus   m klavišą galerijoje žaidėjo veikėją gražiną į buvusę vietą lygyje(Galerijos   langas) | Užsidaro   galerija ir žaidėjas toje pačioje vietoje yra prieš atidarant galerija | Hipotezė   pasitvirtino
+4 | Perėjąs   pirmą lygį atsirakina antras (Levelio pasirinkimo langas) | Kai   žaidėjas baigę pirmą lygį grižęs į lygių pasirinkimo meniu mato kad antras   lygis atrakintas | Hipotezė   pasitvirtino
+5 | Paspaudus   mygtuką "Volume" nustatymuose garsas išsijungę  (Nustatymų langas) | Nėra   garso, kai paspaudžiamas mygtukas "Volume" nustatymuose | Hipotezė   pasitvirtino
+6 | Keisti   rezoliucią  (Nustatymų langas) | Nustatymuose   galima keisti žaidimo rezoliuciją | Hipotezė   pasitvirtino
+7 | Žaidimas   yra pabaigemas kai yra surinkti visi 9 kolekconuojami daiktai (Trečio lygio   langas) | Pasiekus   finišo liniją trečiame lygyje jei visi 9 kolekconuojami daiktai yra surinkti   paleidžiama pabaigos scena | Hipotezė   pasitvirtino
+
+
+
+</body>
+
+</html>
 
 # Vartotojo dokumentacija
 Atsidarius žaidimą, matome pradinį ekraną.
