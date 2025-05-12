@@ -1,4 +1,4 @@
-### **Pilnas ir išsamus techninių užduočių sąrašas**
+**Pilnas ir išsamus techninių užduočių sąrašas**
 
 # Pirmasis sprintas 
 Data – 2025 m. vasario 24 d. – 2025 m. kovo 10 d.
