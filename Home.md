@@ -25,7 +25,7 @@ Kad pilnai atliktume projektą mums reikėjo, kad žaidime žaidėjas galėtų d
 * Ir t.t (visas atliktas užduotis galima rasti [čia](https://github.com/myunnal/studentsodyssey-/wiki/"Jira"-Sprintai-ir-užduotus))
 
 # Architektūra
-Paleidus žaidimą matome žaidimo pradžios meniu, kur galima nueiti į lygių pasirinkimo meniu. Pačioj pradžioj žaidėjas galės tik žaisti pirmą lygį, tada parėjęs jį galės eiti į antrą ir t.t. 
+Paleidus žaidimą matome žaidimo pradžios meniu, kur galima nueiti į lygių pasirinkimo meniu. Pačioj pradžioj žaidėjas galės tik žaisti pirmą lygį, tada parėjęs jį galės eiti į antrą ir t.t. Nuo pat pirmo lygio žaidėjas turi kolekcionuoti daiktus. Kiekvienas daikas yra skirtingas ir jų iš viso yra 9. Kiekvienas lygis turi tam tikrą kiekį daiktų, kurių surinkus žaidėjas negalės pereiti į tolimesnį lygį ir priėjęs lygio galą gaus žinutę, kad dar nėra surinkti visi daiktai. Surinkti daiktai sudedami į inventorių, kurį žaidėjas gali atsidaryti ir uždaryti su M mygtuku. Visi daiktai yra prefabs, kurie užkraunami atskiroje inventoriaus scenoje ir kiekviename inventoriaus slote turi sau priklausančią vietą kurioje išsaugomi. Pati žaidėjo klasė išaugo duomenis apie paskutinę žaidėjo buvio vietą. Kiekviena skirtinga schema turi sau atitinkanti garso takelį kuris yra saugojamas atskiroje klasėje. Surinkus visus daiktus, grįžtama į levelio pasirinkimo sceną kur dabar gali būt matomas atrakintas naujas lygis. Praėjus visus lygius yra paleidžiama automatiškai sugeneruota animacija, kaip žaidėjo veikėjas gauna diplomą, baigia žaidimą.
 
 # Testavimas
 <html xmlns:v="urn:schemas-microsoft-com:vml"
